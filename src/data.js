@@ -1,6 +1,28 @@
-export const initialMenus = [
-    { id: 1, emoji: "🐇", name: "토끼", votes: 0 },
-    { id: 2, emoji: "🐈‍⬛", name: "고양이", votes: 0 },
-    { id: 3, emoji: "🐕", name: "강아지", votes: 0 },
-    { id: 4, emoji: "🦜", name: "앵무새", votes: 0 },
+export const items = [
+  { id: 1, emoji: '🔪', name: '칼' },
+  { id: 2, emoji: '🪓', name: '도끼' },
+  { id: 3, emoji: '🔦', name: '손전등' },
+  { id: 4, emoji: '🧭', name: '나침반' },
+  { id: 5, emoji: '⛺', name: '텐트' },
+  { id: 6, emoji: '🪢', name: '밧줄' },
+  { id: 7, emoji: '🪣', name: '양동이' },
+  { id: 8, emoji: '🎣', name: '낚싯대' },
+  { id: 9, emoji: '🔥', name: '라이터' },
+  { id: 10, emoji: '💧', name: '생수' },
+  { id: 11, emoji: '🥫', name: '통조림' },
+  { id: 12, emoji: '🩹', name: '구급상자' },
+  { id: 13, emoji: '🛶', name: '카누' },
+  { id: 14, emoji: '🪚', name: '톱' },
+  { id: 15, emoji: '📻', name: '라디오' },
+  { id: 16, emoji: '🪞', name: '거울' },
+  { id: 17, emoji: '🔋', name: '배터리' },
+  { id: 18, emoji: '🥽', name: '물안경' },
+  { id: 19, emoji: '🍳', name: '프라이팬' },
+  { id: 20, emoji: '🗺️', name: '지도' },
+  { id: 21, emoji: '🔭', name: '망원경' },
+  { id: 22, emoji: '📱', name: '휴대폰' },
+  { id: 23, emoji: '🧤', name: '장갑' },
+  { id: 24, emoji: '🛟', name: '구명튜브' },
 ]
+
+export const initialMenus = items.slice(0, 8).map(item => ({ ...item, votes: 0 }))

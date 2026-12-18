@@ -8,7 +8,7 @@ const MenuCard = ({ emoji, name, votes ,isTop,onVote}) => {
       </div>
       <div className="card__name">{name}</div>
       <div className="card__votes">{votes}</div>
-      <button type='button' className='card__btn' onClick={onVote}>투표하기</button>
+      <button type='button' className='card__btn' aria-label={name + ' 투표하기'} onClick={onVote}>투표하기</button>
     </li>
   )
 }

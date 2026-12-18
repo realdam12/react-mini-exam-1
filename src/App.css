@@ -1,8 +1,8 @@
 :root {
-  --primary: #ff7a45;
-  --text: #222;
-  --muted: #888;
-  --bg: #fff8f3;
+  --primary: #ffe000;
+  --text: #f5f8ff;
+  --muted: #a9bed4;
+  --bg: #041529;
 }
 
 * {
@@ -13,7 +13,11 @@
 
 body {
   font-family: "Pretendard", "Noto Sans KR", system-ui, sans-serif;
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(#17334d 1px, transparent 1px),
+    linear-gradient(90deg, #17334d 1px, transparent 1px);
+  background-size: 36px 36px;
   color: var(--text);
 }
 
@@ -54,6 +58,10 @@ input {
 
 .add input {
   flex: 1;
+  min-width: 0;
+  background: white;
+  color: #09182f;
+  cursor: text;
   height: 48px;
   padding: 0 16px;
   border: 2px solid #eee;
@@ -71,8 +79,8 @@ input {
   padding: 0 20px;
   border: 0;
   border-radius: 12px;
-  background: var(--text);
-  color: #fff;
+  background: var(--primary);
+  color: #071324;
   font-weight: 700;
   cursor: pointer;
 }
@@ -88,12 +96,13 @@ input {
   position: relative;
   padding: 24px 16px;
   border-radius: 20px;
-  background: #fff;
+  background: #142b44;
   text-align: center;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, .06);
+  box-shadow: inset 0 0 0 1.5px #85a5cb;
 }
 
 .card.is-top {
+  box-shadow: none;
   outline: 3px solid var(--primary);
 }
 
@@ -106,7 +115,7 @@ input {
   padding: 2px 10px;
   border-radius: 99px;
   background: var(--primary);
-  color: #fff;
+  color: #071324;
   font-size: 12px;
   font-weight: 700;
 }
@@ -116,6 +125,7 @@ input {
 }
 
 .card__name {
+  overflow-wrap: anywhere;
   margin: 8px 0 4px;
   font-size: 18px;
   font-weight: 700;
@@ -133,7 +143,7 @@ input {
   border: 0;
   border-radius: 10px;
   background: var(--primary);
-  color: #fff;
+  color: #071324;
   font-weight: 700;
   cursor: pointer;
 }
@@ -148,6 +158,18 @@ input {
 }
 
 .reset {
-  background: #ddd;
+  background: #192f49;
+  box-shadow: inset 0 0 0 1.5px #aec9eb;
   color: var(--text);
 }
+
+.header h1 {
+  word-break: keep-all;
+  text-wrap: balance;
+}
+
+button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+

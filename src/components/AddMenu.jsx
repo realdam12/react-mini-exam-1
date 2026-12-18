@@ -1,10 +1,8 @@
-import React, { useRef } from 'react'
+import { useRef } from 'react'
 
 const AddMenu = ({ onAdd }) => {
 
   const inputRef = useRef(null)
-
-
   const handleSubmit = (e) => {
     e.preventDefault()
 
@@ -12,7 +10,7 @@ const AddMenu = ({ onAdd }) => {
 
     if (!name) {
       inputRef.current.focus()
-      return;
+      return
     }
 
     onAdd(name)
@@ -24,7 +22,8 @@ const AddMenu = ({ onAdd }) => {
       <input
         type="text"
         ref={inputRef}
-        placeholder='좋아하는 동물을 추가해요' />
+        aria-label="추가할 아이템"
+        placeholder="추가할 아이템을 입력하세요" />
       <button type='submit'>추가</button>
     </form>
   )
